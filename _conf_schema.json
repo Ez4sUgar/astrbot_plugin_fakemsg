@@ -1,0 +1,20 @@
+{
+  "admin_qq_list": {
+    "description": "管理员QQ列表",
+    "type": "list",
+    "hint": "被添加到列表中的QQ号将无法被伪造消息，提示'伟大的造物主无法被伪造消息'",
+    "default": []
+  },
+  "daily_limit": {
+    "description": "每日伪造消息限额",
+    "type": "int",
+    "hint": "每天最多允许伪造多少条消息，0表示无限制",
+    "default": 0
+  },
+  "show_processing_msg": {
+    "description": "显示处理中提示",
+    "type": "bool",
+    "hint": "接收到指令后是否回复'正在伪造消息……'",
+    "default": true
+  }
+}
