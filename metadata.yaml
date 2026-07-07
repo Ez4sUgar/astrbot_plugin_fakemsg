@@ -3,6 +3,6 @@ version: 0.1.9
 author: Cvandia
 desc: 伪造消息插件，用于伪造恶搞群友或者好友的消息
 short_desc: 消息伪造插件
-repo: https://github.com/Cvandia/nonebot-plugin-fakemsg
+repo: https://github.com/Ez4sUgar/astrbot_plugin_fakemsg
 support_platforms:
   - aiocqhttp
